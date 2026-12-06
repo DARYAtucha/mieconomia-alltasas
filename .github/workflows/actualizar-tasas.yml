@@ -1,0 +1,39 @@
+name: Actualizar tasas
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # cada 5 min (GitHub puede retrasarlo)
+  workflow_dispatch:         # boton "Run workflow" para probar a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tasas
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      # Trae los datos anteriores para conservarlos si algun endpoint falla
+      - name: Restaurar datos anteriores
+        run: |
+          git clone -q --depth 1 --branch data \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" data \
+            || mkdir -p data
+
+      - name: Descargar tasas
+        env:
+          TASO_API_URL: ${{ vars.TASO_API_URL }}
+          FETCH_IMAGE: ${{ vars.FETCH_IMAGE }}
+          HISTORY_DAYS: ${{ vars.HISTORY_DAYS }}
+        run: python3 scripts/fetch_tasas.py
+
+      - name: Publicar en la rama data
+        run: |
+          bash scripts/publish.sh \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
