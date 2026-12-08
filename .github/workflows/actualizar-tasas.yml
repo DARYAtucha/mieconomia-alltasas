@@ -33,6 +33,13 @@ jobs:
           HISTORY_DAYS: ${{ vars.HISTORY_DAYS }}
         run: python3 scripts/fetch_tasas.py
 
+      # NUEVO (11.11): guarda el historial diario de TODAS las monedas en data/history_all.json
+      # La app lo usa para la tendencia de las monedas que la API principal no trae con historial.
+      # Si falla, no pasa nada: sigue publicando las tasas normalmente.
+      - name: Guardar historial de todas las monedas
+        continue-on-error: true
+        run: python3 scripts/historial.py
+
       - name: Publicar en la rama data
         run: |
           bash scripts/publish.sh \
