@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-12-12T15:00:49Z",
+  "source": "http://tasalo.duckdns.org:8040",
+  "ok": [
+    "latest",
+    "eltoque",
+    "bcc",
+    "history_local"
+  ],
+  "failed": {
+    "cadeca": "http://tasalo.duckdns.org:8040/api/v1/tasas/cadeca: HTTP Error 404: Not Found",
+    "cubanomic": "http://tasalo.duckdns.org:8040/api/v1/tasas/cubanomic: HTTP Error 404: Not Found"
+  }
+}
