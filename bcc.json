@@ -1,0 +1,69 @@
+{
+  "source": "bcc",
+  "rates": {
+    "AUD": {
+      "rate": 602.4914,
+      "buy": null,
+      "sell": null,
+      "change": "neutral",
+      "prev_rate": 602.4914
+    },
+    "CAD": {
+      "rate": 645.34,
+      "buy": null,
+      "sell": null,
+      "change": "neutral",
+      "prev_rate": 645.34
+    },
+    "CHF": {
+      "rate": 1072.4354,
+      "buy": null,
+      "sell": null,
+      "change": "neutral",
+      "prev_rate": 1072.4354
+    },
+    "EUR": {
+      "rate": 996.308,
+      "buy": null,
+      "sell": null,
+      "change": "neutral",
+      "prev_rate": 996.308
+    },
+    "GBP": {
+      "rate": 1192.7736,
+      "buy": null,
+      "sell": null,
+      "change": "neutral",
+      "prev_rate": 1192.7736
+    },
+    "JPY": {
+      "rate": 0.1735,
+      "buy": null,
+      "sell": null,
+      "change": "neutral",
+      "prev_rate": 0.1735
+    },
+    "MXN": {
+      "rate": 46.5964,
+      "buy": null,
+      "sell": null,
+      "change": "neutral",
+      "prev_rate": 46.5964
+    },
+    "RUB": {
+      "rate": 11.1528,
+      "buy": null,
+      "sell": null,
+      "change": "neutral",
+      "prev_rate": 11.1528
+    },
+    "USD": {
+      "rate": 932.0,
+      "buy": null,
+      "sell": null,
+      "change": "neutral",
+      "prev_rate": 932.0
+    }
+  },
+  "updated_at": "2026-12-19T17:18:49.051116Z"
+}
