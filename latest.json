@@ -1,0 +1,553 @@
+{
+  "ok": true,
+  "data": {
+    "eltoque": {
+      "EUR": {
+        "rate": 1010.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 1010.0,
+        "name": "Euro",
+        "group": "main",
+        "tier": "market",
+        "offers": 77,
+        "order": 1
+      },
+      "USD": {
+        "rate": 970.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 970.0,
+        "name": "Dólar",
+        "group": "main",
+        "tier": "market",
+        "offers": 221,
+        "order": 2
+      },
+      "ZELLE": {
+        "rate": 975.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 975.0,
+        "name": "Zelle",
+        "group": "main",
+        "tier": "reference",
+        "offers": 0,
+        "order": 3
+      },
+      "MLC": {
+        "rate": 18.06,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 18.06,
+        "name": "USD en saldo de cuenta bancaria",
+        "group": "main",
+        "tier": "reference",
+        "offers": 0,
+        "order": 4
+      },
+      "CLA": {
+        "rate": 970.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 970.0,
+        "name": "Tarjeta Clásica",
+        "group": "main",
+        "tier": "market",
+        "offers": 17,
+        "order": 5
+      },
+      "BTC": {
+        "rate": 876.09,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 876.6,
+        "name": "Bitcoin",
+        "group": "crypto",
+        "tier": "market",
+        "offers": 2,
+        "order": 1
+      },
+      "TRX": {
+        "rate": 422.02,
+        "buy": null,
+        "sell": null,
+        "change": "up",
+        "prev_rate": 419.39,
+        "name": "Tron",
+        "group": "crypto",
+        "tier": "market",
+        "offers": 1,
+        "order": 2
+      },
+      "USDT": {
+        "rate": 1310.0,
+        "buy": null,
+        "sell": null,
+        "change": "up",
+        "prev_rate": 1305.0,
+        "name": "Tether (TRC20)",
+        "group": "crypto",
+        "tier": "market",
+        "offers": 34,
+        "order": 3
+      },
+      "LTC": {
+        "rate": 45999.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 45999.0,
+        "name": "Litecoin",
+        "group": "crypto",
+        "tier": "reference",
+        "offers": 0,
+        "order": 5
+      },
+      "CAD": {
+        "rate": 600.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 600.0,
+        "name": "Dólar canadiense",
+        "group": "other",
+        "tier": "market",
+        "offers": 3,
+        "order": 1
+      },
+      "MXN": {
+        "rate": 53.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 53.0,
+        "name": "Peso mexicano",
+        "group": "other",
+        "tier": "market",
+        "offers": 4,
+        "order": 2
+      },
+      "GBP": {
+        "rate": 975.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 975.0,
+        "name": "Libra esterlina",
+        "group": "other",
+        "tier": "reference",
+        "offers": 0,
+        "order": 3
+      },
+      "AUD": {
+        "rate": 960.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 960.0,
+        "name": "Dólar australiano",
+        "group": "other",
+        "tier": "reference",
+        "offers": 0,
+        "order": 4
+      },
+      "BRL": {
+        "rate": 130.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 130.0,
+        "name": "Real brasileño",
+        "group": "other",
+        "tier": "market",
+        "offers": 1,
+        "order": 5
+      },
+      "ALL": {
+        "rate": 80.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 80.0,
+        "name": null,
+        "group": "other",
+        "tier": "reference",
+        "offers": 0,
+        "order": 999
+      },
+      "JMD": {
+        "rate": 1500.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 1500.0,
+        "name": "Dólar jamaicano",
+        "group": "other",
+        "tier": "reference",
+        "offers": 0,
+        "order": 999
+      },
+      "NIO": {
+        "rate": 20.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 20.0,
+        "name": null,
+        "group": "other",
+        "tier": "reference",
+        "offers": 0,
+        "order": 999
+      },
+      "SOS": {
+        "rate": 8500.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 8500.0,
+        "name": null,
+        "group": "other",
+        "tier": "reference",
+        "offers": 0,
+        "order": 999
+      },
+      "USDT_BEP20": {
+        "rate": 1400.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 1400.0,
+        "name": null,
+        "group": "other",
+        "tier": "market",
+        "offers": 2,
+        "order": 999
+      },
+      "UYP": {
+        "rate": 60.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 60.0,
+        "name": "Peso uruguayo",
+        "group": "other",
+        "tier": "reference",
+        "offers": 0,
+        "order": 999
+      }
+    },
+    "bcc": {
+      "AUD": {
+        "rate": 605.4655,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 605.4655
+      },
+      "CAD": {
+        "rate": 648.251,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 648.251
+      },
+      "CHF": {
+        "rate": 1077.4644,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 1077.4644
+      },
+      "EUR": {
+        "rate": 991.441,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 991.441
+      },
+      "GBP": {
+        "rate": 1188.9353,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 1188.9353
+      },
+      "JPY": {
+        "rate": 0.1737,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 0.1737
+      },
+      "MXN": {
+        "rate": 46.6917,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 46.6917
+      },
+      "RUB": {
+        "rate": 11.2004,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 11.2004
+      },
+      "USD": {
+        "rate": 934.0,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 934.0
+      }
+    },
+    "binance": {
+      "BTC": {
+        "rate": 46757.73,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 46911.1
+      },
+      "ETH": {
+        "rate": 1511.19,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 1525.27
+      },
+      "XRP": {
+        "rate": 0.7172,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 0.721
+      },
+      "BCH": {
+        "rate": 175.3,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 177.1
+      },
+      "LTC": {
+        "rate": 38.85,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 39.06
+      },
+      "BNB": {
+        "rate": 445.4,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 447.7
+      },
+      "ADA": {
+        "rate": 0.118,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 0.1188
+      },
+      "ETC": {
+        "rate": 4.42,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 4.43
+      },
+      "XLM": {
+        "rate": 0.1024,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 0.1028
+      },
+      "DOGE": {
+        "rate": 0.0435,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 0.0438
+      },
+      "ATOM": {
+        "rate": 0.879,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 0.879
+      },
+      "UNI": {
+        "rate": 4.371,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 4.451
+      },
+      "SOL": {
+        "rate": 57.16,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 57.52
+      },
+      "FIL": {
+        "rate": 0.4263,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 0.4263
+      },
+      "AVAX": {
+        "rate": 5.218,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 5.303
+      },
+      "DOT": {
+        "rate": 0.492,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 0.495
+      },
+      "MATIC": {
+        "rate": 0.4492,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 0.4492
+      },
+      "ALGO": {
+        "rate": 0.1049,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 0.1062
+      },
+      "LINK": {
+        "rate": 7.008,
+        "buy": null,
+        "sell": null,
+        "change": "down",
+        "prev_rate": 7.056
+      },
+      "TRX": {
+        "rate": 0.285,
+        "buy": null,
+        "sell": null,
+        "change": "neutral",
+        "prev_rate": 0.285
+      }
+    },
+    "qvapay": {
+      "CUP": {
+        "rate": 1291.9792499999999,
+        "buy": 1288.6306,
+        "sell": 1295.3279,
+        "change": "up",
+        "prev_rate": 1289.78605,
+        "name": "CUP",
+        "kind": "bank",
+        "count": 1045
+      },
+      "MLC": {
+        "rate": 1.3992499999999999,
+        "buy": 1.3,
+        "sell": 1.4985,
+        "change": "neutral",
+        "prev_rate": 1.3992499999999999,
+        "name": "MLC",
+        "kind": "bank",
+        "count": 9
+      },
+      "TROPIPAY": {
+        "rate": 0.9638,
+        "buy": 0.9593,
+        "sell": 0.9683,
+        "change": "neutral",
+        "prev_rate": 0.9638,
+        "name": "TropiPay",
+        "kind": "wallet",
+        "count": 7
+      },
+      "ETECSA": {
+        "rate": 218.481,
+        "buy": 218.8894,
+        "sell": 218.0726,
+        "change": "down",
+        "prev_rate": 218.52265,
+        "name": "ETECSA",
+        "kind": "wallet",
+        "count": 380
+      },
+      "ZELLE": {
+        "rate": 1.02175,
+        "buy": 1.02,
+        "sell": 1.0235,
+        "change": "neutral",
+        "prev_rate": 1.02175,
+        "name": "Zelle",
+        "kind": "bank",
+        "count": 10
+      },
+      "CLASICA": {
+        "rate": 1.05865,
+        "buy": 1.0565,
+        "sell": 1.0608,
+        "change": "neutral",
+        "prev_rate": 1.0587499999999999,
+        "name": "CLASICA",
+        "kind": "bank",
+        "count": 76
+      },
+      "BOLSATM": {
+        "rate": 1211.4481,
+        "buy": 1211.4481,
+        "sell": 1211.4481,
+        "change": "neutral",
+        "prev_rate": 1211.4481,
+        "name": "Bolsa TM",
+        "kind": "wallet",
+        "count": 25
+      },
+      "BANDECPREPAGO": {
+        "rate": 1.0798999999999999,
+        "buy": 1.0686,
+        "sell": 1.0912,
+        "change": "neutral",
+        "prev_rate": 1.0798999999999999,
+        "name": "Tropical",
+        "kind": "bank",
+        "count": 28
+      },
+      "CUPCASH": {
+        "rate": 949.6435,
+        "buy": 1000.0,
+        "sell": 899.287,
+        "change": "neutral",
+        "prev_rate": 949.6435,
+        "name": "CUP Cash",
+        "kind": "cash",
+        "count": 4
+      }
+    }
+  },
+  "updated_at": "2027-01-02T14:24:44.832521Z",
+  "sources_updated_at": {
+    "eltoque": "2027-01-02T14:13:04.293581Z",
+    "binance": "2027-01-02T14:13:04.296805Z",
+    "bcc": "2027-01-02T14:13:04.297856Z",
+    "qvapay": "2027-01-02T14:13:04.298446Z"
+  }
+}
